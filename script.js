@@ -233,6 +233,23 @@ function renderSite() {
         document.getElementById('dove-map').innerHTML = `<iframe src="${c.mapEmbed}" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Map"></iframe>`;
     }
 
+    // Reserve buttons
+    const reservePhone = C.contact && C.contact.phone ? `tel:${C.contact.phone.number}` : '#dove';
+    const navReserve = document.getElementById('nav-reserve');
+    const heroReserve = document.getElementById('hero-reserve');
+    if (navReserve) {
+        navReserve.href = reservePhone;
+        navReserve.setAttribute('data-' + L1, L1 === 'es' ? 'Reservar' : 'Prenota');
+        navReserve.setAttribute('data-' + L2, 'Reserve');
+        navReserve.textContent = L1 === 'es' ? 'Reservar' : 'Prenota';
+    }
+    if (heroReserve) {
+        heroReserve.href = reservePhone;
+        heroReserve.setAttribute('data-' + L1, L1 === 'es' ? 'Reservar Mesa' : 'Prenota un Tavolo');
+        heroReserve.setAttribute('data-' + L2, 'Reserve a Table');
+        heroReserve.textContent = L1 === 'es' ? 'Reservar Mesa' : 'Prenota un Tavolo';
+    }
+
     // Footer
     document.getElementById('footer-name').textContent = `${C.name} — ${C.subtitle}`;
     document.getElementById('footer-addr').textContent = c.addressShort || '';
