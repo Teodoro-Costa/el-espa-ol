@@ -1,5 +1,5 @@
 // ============================================================
-// RESTAURANT CONFIG — Los Gallegos
+// RESTAURANT CONFIG — El Español US
 // ============================================================
 
 const CONFIG = {
@@ -9,133 +9,109 @@ const CONFIG = {
     langSecondary: "en",
 
     // --- Identity ---
-    name: "Los Gallegos",
-    subtitle: "Miami",
+    name: "El Español",
+    subtitle: "Tapas & Market",
     type: { es: "Restaurante Español", en: "Spanish Restaurant" },
-    locationTag: { es: "Tradición gallega en Bird Road", en: "Galician tradition on Bird Road" },
+    locationTag: { es: "Sabor de Segovia en Miami", en: "A taste of Segovia in Miami" },
     description: {
-        es: "Pulpo a la gallega, paella valenciana y el sabor auténtico de Galicia. Más de 40 años sirviendo a Miami como en casa.",
-        en: "Galician octopus, Valencian paella, and the authentic taste of Galicia. Over 40 years serving Miami like family."
+        es: "Tapas auténticas, especialidades del chef segoviano y un mercado con productos importados de España. Cocina de verdad en el corazón de Miami.",
+        en: "Authentic tapas, Segovian chef specials, and a market with imported Spanish products. Real cooking in the heart of Miami."
     },
 
     // --- About Section ---
-    aboutHeading: { es: "No es un restaurante.<br>Es familia.", en: "Not a restaurant.<br>It's family." },
+    aboutHeading: { es: "No es solo un restaurante.<br>Es un rincón de España.", en: "Not just a restaurant.<br>It's a corner of Spain." },
     aboutText: [
         {
-            es: "Aquí no encontrarás platos de moda ni fusión innecesaria. Encontrarás el pulpo como lo hacen en Galicia, la tortilla española de toda la vida, y la paella que tarda 45 minutos porque las cosas buenas se hacen con calma.",
-            en: "Here you won't find trendy dishes or unnecessary fusion. You'll find octopus the way they make it in Galicia, a proper Spanish omelet, and paella that takes 45 minutes because good things take time."
+            es: "El Español nace de la mano de un chef segoviano que trae a Miami la cocina de toda la vida — sin atajos, sin fusión innecesaria. Aquí las croquetas se hacen como en casa, el pulpo llega a la mesa como en Galicia, y la carillada se cocina a fuego lento porque las prisas no caben en esta cocina.",
+            en: "El Español was born from the hands of a Segovian chef who brings Miami the cooking of a lifetime — no shortcuts, no unnecessary fusion. Here the croquettes are made like at home, the octopus arrives at the table like in Galicia, and the pork cheeks are slow-cooked because there's no rush in this kitchen."
         },
         {
-            es: "Los Gallegos es así desde hace más de 40 años: acogedor, generoso, auténtico. Como cenar en casa de la familia — donde te conocen por nombre y siempre tienen el vino perfecto.",
-            en: "Los Gallegos has been like that for over 40 years: warm, generous, authentic. Like dining at the family home — where they know you by name and always have the perfect wine."
+            es: "Más que un restaurante, es una bodega española donde puedes sentarte a comer unas tapas o llevarte jamón, membrillo y productos importados. Un sitio pequeño, auténtico y con alma — donde el chef te sirve, te habla y te hace sentir como en un pueblo de España.",
+            en: "More than a restaurant, it's a Spanish bodega where you can sit down for tapas or take home jamón, membrillo, and imported products. A small, authentic spot with soul — where the chef serves you, talks to you, and makes you feel like you're in a small town in Spain."
         }
     ],
 
     // --- Stats (shown below about text) ---
     stats: [
-        { value: "4.5", label: "on Google" },
-        { value: "415+", label: { es: "reseñas", en: "reviews" } }
+        { value: "4.8", label: "on Google" },
+        { value: "85+", label: { es: "reseñas", en: "reviews" } }
     ],
 
     // --- Reviews ---
     reviews: [
-        { text: "One of the best and most authentic Spanish restaurants in Miami.", cite: "— Google Reviews" },
-        { text: "Feels like walking into a family restaurant in Galicia. 15 years coming here.", cite: "— Google Reviews" },
-        { text: "The paella Valenciana and sangria were both delicious. Felt right at home.", cite: "— Google Reviews" },
-        { text: "An authentic Spanish hole in the wall serving great quality food and wine.", cite: "— Yelp" },
-        { text: "The ambiance was similar to restaurants in Spain. Waiters were funny and interactive.", cite: "— Google Reviews" }
+        { text: "The chef serves you and talks to you — it feels like being in a small town in Spain.", cite: "— Google Reviews" },
+        { text: "One of the few restaurants where the food feels truly authentic. Staff is very friendly.", cite: "— Google Reviews" },
+        { text: "Hidden gem with amazing food. The jamón croquettes were crispy and perfect.", cite: "— Google Reviews" },
+        { text: "I have never been to a better Spanish restaurant in Miami. Food and service are the best.", cite: "— Google Reviews" },
+        { text: "The gambas, garbanzos, and carrillada de cerdo — delicious tapas. A neighborhood gem.", cite: "— Google Reviews" },
+        { text: "Prices are unbelievably low for the quality. Authentic Spanish cooking at its finest.", cite: "— Google Reviews" }
     ],
 
     // --- Marquee (scrolling text in hero) ---
-    marquee: "Pulpo a la Gallega · Paella Valenciana · Tortilla Española · Croquetas de Jamón · Gambas al Ajillo · Filet Mignon a los Gallegos · Caldo Gallego · Sangría",
+    marquee: "Jamón Ibérico · Pulpo a la Gallega · Gambas al Ajillo · Carillada de Cerdo · Torreznos · Croquetas · Tarta de Santiago · Huevos Estrellados",
 
     // --- Menu ---
     menu: [
         {
             id: "tapas",
             label: { es: "Tapas", en: "Tapas" },
-            note: { es: "Frías y calientes, como en cualquier bar de España.", en: "Cold and hot, just like any bar in Spain." },
+            note: { es: "Jueves: 50% en todas las tapas.", en: "Thursdays: 50% off all tapas." },
             groups: [
                 {
-                    title: { es: "Tapas Frías", en: "Cold Tapas" },
+                    title: { es: "Tapas Clásicas", en: "Classic Tapas" },
                     items: [
-                        { name: "Tabla Ibérica", price: "16.95" },
-                        { name: "Salpicón de Mariscos", price: "12.00" },
-                        { name: "Boquerones en Vinagre", price: "9.95" },
-                        { name: "Jamón Serrano y Queso Manchego", price: "12.95" },
-                        { name: "Ensalada Rusa", price: "7.95" },
-                        { name: "Aceitunas Aliñadas", price: "5.95" }
+                        { name: "Papas Alioli", price: "4.99" },
+                        { name: "Chorizo a la Sidra", price: "4.99" },
+                        { name: "Chistorra al Vino Blanco", price: "4.99" },
+                        { name: "Papas Bravas", price: "4.99" },
+                        { name: "Aceitunas Aliñadas", price: "4.99" },
+                        { name: "Salmorejo", price: "4.99" },
+                        { name: "Gazpacho", price: "4.99" }
                     ]
                 },
                 {
-                    title: { es: "Tapas Calientes", en: "Hot Tapas" },
+                    title: { es: "Tapas de la Casa", en: "House Tapas" },
                     items: [
-                        { name: "Tortilla Española", price: "4.95" },
-                        { name: "Gambas al Ajillo", price: "12.00" },
-                        { name: "Patatas Bravas", price: "12.00" },
-                        { name: "Chorizo a la Sidra", price: "13.00" },
-                        { name: "Garbanzos Fritos", price: "7.95" },
-                        { name: "Croquetas de Jamón", price: "8.95" },
-                        { name: "Croquetas de Bacalao", price: "8.95" },
-                        { name: "Calamares Fritos", price: "10.95" },
-                        { name: "Chorizo Frito al Vino", price: "9.95" },
-                        { name: "Pimientos Rellenos de Bacalao", price: "11.95" }
+                        { name: "Mejillones al Vapor", price: "8.99" },
+                        { name: "Champiñones al Ajillo", price: "8.99" },
+                        { name: "Gambas al Ajillo", price: "12.99" },
+                        { name: "Ensalada de Tomate y Atún", price: "8.99" },
+                        { name: "Callos a la Madrileña", price: "8.99" },
+                        { name: "Costillas de Cerdo Adobadas", price: "8.99" },
+                        { name: "Hamburguesa Castellana", price: "8.99" },
+                        { name: "Garbanzos Fritos con Chorizo", price: "8.99" },
+                        { name: "Torreznos", price: "8.99" },
+                        { name: "Lentejas de la Abuela", price: "8.99" }
                     ]
                 }
             ]
         },
         {
-            id: "sopas",
-            label: { es: "Sopas", en: "Soups" },
+            id: "tablas",
+            label: { es: "Tablas", en: "Boards" },
             groups: [{
                 title: null,
                 items: [
-                    { name: "Sopa de Marisco", price: "8.95" },
-                    { name: "Sopa Castellana", price: "6.95" },
-                    { name: "Caldo Gallego", price: "7.95" }
+                    { name: "Queso", price: "12.99" },
+                    { name: "Papas con Carne", price: "12.99" },
+                    { name: "Tabla de Embutidos", price: "13.99" }
                 ]
             }]
         },
         {
-            id: "paella",
-            label: { es: "Paellas", en: "Paellas" },
-            note: { es: "Para 2 personas. Preparación ~45 minutos.", en: "Serves 2. ~45 minute preparation." },
+            id: "especiales",
+            label: { es: "Especiales del Chef", en: "Chef Specials" },
+            note: { es: "Los platos que definen nuestra cocina.", en: "The dishes that define our kitchen." },
             groups: [{
                 title: null,
                 items: [
-                    { name: "Paella Valenciana", price: "44.00" },
-                    { name: "Paella de Mariscos", price: "50.00" },
-                    { name: "Paella de Langosta", price: "80.00" }
+                    { name: "Carillada de Cerdo", price: "16.99" },
+                    { name: "Arroz Semanal", price: "16.99" },
+                    { name: "Pulpo a la Gallega", price: "16.99" },
+                    { name: "Huevos Estrellados con Jamón", price: "16.99" },
+                    { name: "Bacalao a la Riojana", price: "16.99" }
                 ]
             }]
-        },
-        {
-            id: "pescado",
-            label: { es: "Pescados", en: "Seafood" },
-            groups: [
-                {
-                    title: { es: "Pescados y Mariscos", en: "Fish & Seafood" },
-                    items: [
-                        { name: "Pulpo a la Gallega", price: "17.00" },
-                        { name: "Corvina a la Plancha", price: "22.95" },
-                        { name: "Corvina a la Kosquera", price: "22.95" },
-                        { name: "Bacalao a la Vizcaína", price: "21.95" },
-                        { name: "Salmón a la Mostaza", price: "20.95" },
-                        { name: "Salmón al Champagne", price: "22.95" },
-                        { name: "Langosta a la Parrilla", price: "MP" }
-                    ]
-                },
-                {
-                    title: { es: "Carnes", en: "Meat" },
-                    items: [
-                        { name: "Filet Mignon a los Gallegos", price: "32.00" },
-                        { name: "Chuletón de Ternera", price: "29.95" },
-                        { name: "NY Steak a la Plancha", price: "21.50" },
-                        { name: "Chuletas de Cordero", price: "26.95" },
-                        { name: "Churrasco al Grill", price: "22.95" }
-                    ]
-                }
-            ]
         },
         {
             id: "postres",
@@ -144,16 +120,18 @@ const CONFIG = {
                 {
                     title: { es: "Postres", en: "Desserts" },
                     items: [
-                        { name: "Flan", price: "6.00" },
-                        { name: "Natilla", price: "6.00" }
+                        { name: "Natillas", price: "6.49" },
+                        { name: "Tarta de Queso", price: "8.99" },
+                        { name: "Tarta de Santiago", price: "8.99" }
                     ]
                 },
                 {
-                    title: { es: "Bebidas", en: "Drinks" },
+                    title: { es: "Acompañamientos", en: "Sides" },
                     items: [
-                        { name: "Sangría (jarra)", price: "18.00" },
-                        { name: "Vino de la Casa", price: "8.00" },
-                        { name: "Cerveza", price: "5.00" }
+                        { name: "Arroz Blanco", price: "2.59" },
+                        { name: "Alioli", price: "2.59" },
+                        { name: "Pan Extra", price: "2.59" },
+                        { name: "Pimientos Asados", price: "3.99" }
                     ]
                 }
             ]
@@ -162,18 +140,17 @@ const CONFIG = {
 
     // --- Contact ---
     contact: {
-        address: "6549 Bird Rd<br>Miami, FL 33155",
-        addressShort: "6549 Bird Rd, Miami, FL",
-        phone: { number: "+13056613040", display: "(305) 661-3040" },
-        hours: { es: "Lun — Jue 11:30–22:00 · Vie 11:30–23:00 · Sáb 12:00–23:00 · Dom 12:00–22:00", en: "Mon–Thu 11:30am–10pm · Fri 11:30am–11pm · Sat 12pm–11pm · Sun 12pm–10pm" },
+        address: "12700 SW 122nd Ave, Ste 111<br>Miami, FL 33186",
+        addressShort: "12700 SW 122nd Ave, Miami, FL",
+        phone: { number: "+17864291236", display: "(786) 429-1236" },
+        hours: { es: "Mar — Jue 10:00–17:00 · Vie — Sáb 10:00–21:00 · Dom — Lun Cerrado", en: "Tue–Thu 10am–5pm · Fri–Sat 10am–9pm · Sun–Mon Closed" },
         payments: "Cash, Visa, Mastercard",
         wifi: null,
         accessibility: { es: "Acceso para sillas de ruedas", en: "Wheelchair accessible" },
-        mapEmbed: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3594.5!2d-80.3107!3d25.7375!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x88d9b7e5c0b5d7ed%3A0x4a9b8e9c8f7d6e5a!2sLos%20Gallegos%20Restaurant!5e0!3m2!1sen!2sus!4v1",
+        mapEmbed: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3594.5!2d-80.3917!3d25.6507!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x88d9c1027431a0f7%3A0x7957eeccb5add212!2sEl%20Espa%C3%B1ol%20US!5e0!3m2!1sen!2sus!4v1",
         links: [
-            { label: "Instagram", url: "https://www.instagram.com/losgallegosmiami/" },
-            { label: "Facebook", url: "https://www.facebook.com/losgallegosmiami/" },
-            { label: "OpenTable", url: "https://www.opentable.com/r/los-gallegos-restaurant-miami" }
+            { label: "Instagram", url: "https://www.instagram.com/elespanolus/" },
+            { label: "Yelp", url: "https://www.yelp.com/biz/el-espanol-tapas-and-market-miami" }
         ]
     },
 
